@@ -4,7 +4,7 @@ Feature videos, straight from your Claude.
 
 A free plugin for Claude on your Mac. Give it a web page, or record your screen. Claude writes, records, edits and uploads the video to your own YouTube channel, then puts the link on your clipboard.
 
-**Download the latest version:** [creator-video-kit.zip](https://github.com/imrees/creator-video-kit-beta/raw/main/creator-video-kit.zip)
+**Download the latest version:** [creator-video-kit.zip](https://github.com/imrees/creator-video-kit/raw/main/creator-video-kit.zip)
 
 Examples: [Creative kit examples on YouTube](https://www.youtube.com/playlist?list=PLSBVqsLeE5kI) · About the kit: [reesgargi.com/kit](https://reesgargi.com/kit)
 

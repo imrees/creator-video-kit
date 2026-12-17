@@ -2,7 +2,18 @@
 
 The download is always the file `creator-video-kit.zip` in this repository, so the link in the README always gets the latest.
 
-**Current download: 0.1.0-beta.7.**
+**Current download: 0.1.0-beta.8.**
+
+## 0.1.0-beta.8
+
+- **You stay on your craft.** Claude asks one round of short questions, decides the rest, tells you what it chose, and checks its own work before you see it. Things you correct once go on a lessons list in your profile, so you never say them twice.
+- **A video with your face and your screen, finished.** The kit measures the take and decides who the viewer looks at: your face full screen while you talk, the screen (cropped to what matters) beside you while you show something, your face larger when the look deserves it. No more small camera window over a still screen.
+- **A lofi look for weak camera footage.** Soft picture, light behind you? The kit notices and makes it the style of the whole video: warm, faded, grain, dust, a light leak. A weakness becomes a choice.
+- **Motion presets:** chapter card and chapter bar, key line, list beside you, comparison, tally, quote, a journey line with your moving face as the pointer, callout, lower third, fast-forward badge, end card. Music that stays under your voice, and small sounds on the motion.
+- **Keep the good mistakes.** A stumble you laughed at is proposed, not cut: it plays, gets screwed up and thrown in a bin, your own reaction follows, then the clean take.
+- **New checks:** is the light behind you, are the lips on the voice, how much of the finished video stands still, how loud should the music be, and the level proved after encoding.
+- **Fixed from the first full run on a Mac:** the hidden browser was sometimes not found, the storyboard sheet failed, highlights could land beside the phrase, two scripts ended without a result, Ears refused long videos, and sound could drift a few hundredths of a second over a long render.
+- Honest note: beta.8 was tested in a Linux workspace. Tell us what breaks on your Mac.
 
 ## 0.1.0-beta.7
 

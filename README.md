@@ -4,7 +4,7 @@ Creative videos, for every creator.
 
 A free plugin for Claude on your Mac. Give it a web page, a clip of you talking, or your screen. Claude storyboards, edits and checks the video, uploads it to your own YouTube channel after your yes, and puts the link on your clipboard.
 
-**Download the latest version:** [creator-video-kit.zip](https://github.com/imrees/creator-video-kit/raw/main/creator-video-kit.zip) (0.1.0-beta.7, [release notes](RELEASE-NOTES.md))
+**Download the latest version:** [creator-video-kit.zip](https://github.com/imrees/creator-video-kit/raw/main/creator-video-kit.zip) (0.1.0-beta.8, [release notes](RELEASE-NOTES.md))
 
 Examples: [Creative kit examples on YouTube](https://www.youtube.com/playlist?list=PLSBVqsLeE5kI) · About the kit: [reesgargi.com/kit](https://reesgargi.com/kit)
 
@@ -12,7 +12,7 @@ Examples: [Creative kit examples on YouTube](https://www.youtube.com/playlist?li
 
 - **Make website video.** Give Claude a link. It works out who the video is for, writes five scenes, takes sharp pictures of the page and builds the video with a moving camera and a pointer. You approve a storyboard made of real frames before it renders.
 - **Make my camera video.** Hand over a clip of you talking. Claude cuts it, times captions to your words, and adds cards, counters, memes and a closing card, as a vertical short or a YouTube video.
-- **Record my app.** Say "Let's record". OpenScreen records your screen; Claude cuts the pauses, zooms on the clicks and adds captions.
+- **Record my app.** Say "Let's record". OpenScreen records your screen, with or without your camera; Claude cuts the pauses, zooms on the clicks and adds captions. When you are on camera, the video is built around you: your face full screen while you talk, the screen beside you while you show something, chapters, key lines, graphics and music.
 - **Share with team.** After your yes, the video goes to your YouTube channel as Unlisted or Private, and the link lands on your clipboard. Cmd+U does the same for any video in Finder, even when Claude is closed.
 - **Ears.** Claude cannot hear your video. Ears can: a second listener that catches a clipped word, a cough, or music over your voice before you publish. Optional, with the pass from your welcome email.
 

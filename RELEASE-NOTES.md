@@ -2,7 +2,22 @@
 
 The download is always the file `creator-video-kit.zip` in this repository, so the link in the README always gets the latest.
 
-**Current download: 0.1.0-beta.8.**
+**Current download: 0.1.0-beta.9.**
+
+## 0.1.0-beta.9
+
+- **"What should I record?"** A new skill, Next Video. Claude reads the work you did with it, finds the video in it, plans it and writes talking points in your voice. Say "I'm here" and the recording starts. When you finish something your audience would care about, it may offer once: "Make a video about it?"
+- **Words that read on a phone.** When you type, the screen zooms to what you type, and stays until you have finished, even while you read it aloud. Where a zoom cannot make the words big enough, they are redrawn large and typed out. Close-ups of the one thing you talk about replace the whole window.
+- **The slow camera.** For the lines that matter, a slow documentary move instead of cuts: a push towards you before the line, a pull back into the silence after it, or a slow drift. No cards over them, quieter captions. The kind of video sets how many; the moment decides where.
+- **Two cameras.** Record a second angle on your phone; the kit lines it up with the first by sound, converts the iPhone's HDR colour, and cuts between the angles.
+- **A draft to watch.** On a long video you watch a quick half-size draft once before the full render, so a note on timing costs minutes, not another half hour.
+- **New checks:** a card over your words, the screen leaving while you type, a cut that lost a word (the "something" that went missing from the demo video), retakes the transcript hides, clicks in the sound before it is mastered.
+- **Thumbnails from the kit,** in a preset for the kind of video (documentary first), with your brand and your notes on earlier ones. And a publishing list: the link first, titles that do not repeat the thumbnail, the playlist you always use, a pinned comment, and what to set in YouTube Studio.
+- **New parts:** close-up cards, key presses, a notification sliding in, a slip of the tongue set right, memes over the running video. A journey line no longer gives away its stops before you reach them. A camcorder stamp can fade out after the opening.
+- **Edits without new exports:** cuts, a take split around another video, and muted stretches are made on the stage itself, so your notes become one-line changes.
+- **Renders:** a safer sound encoder (no more clicks), how long is left, keeping finished pieces after a late fix, and a warning when grain makes a file too big.
+- **Stock from any library you have connected,** not only Envato.
+- Honest note: beta.9 was built and tested in a Linux workspace, with made-up footage. Tell us what breaks on your Mac.
 
 ## 0.1.0-beta.8
 
